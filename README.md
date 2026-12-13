@@ -1,7 +1,6 @@
 # moach
 
-**moach** (מוח) is a local-Qwen-managed hybrid document, metadata, and traceability service
-for `gly.fish`, designed to scale cleanly to enterprise BI and data-analysis pipelines.
+**moach** is a local-Qwen-managed hybrid document, metadata, and traceability service, designed to scale cleanly.
 
 Documentation:
 - Design specification: [sefer/moach/design.md](../sefer/moach/design.md)
