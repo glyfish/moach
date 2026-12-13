@@ -1,0 +1,37 @@
+# Configured read-only sources for moach.
+# Relative paths resolve against this file's directory (moach repo root).
+
+workspaces:
+  engineering:
+    visibility: internal
+    loaders:
+      - type: markdown
+        name: sefer
+        path: ../sefer
+        exclude:
+          - "research/**"
+          - ".git/**"
+      - type: code_traces
+        repos:
+          - name: meida
+            path: ../meida
+          - name: yada
+            path: ../yada
+          - name: alef
+            path: ../alef
+          - name: navi
+            path: ../navi
+
+  changelog:
+    visibility: internal
+    loaders:
+      - type: git_commits
+        repos:
+          - name: sefer
+            path: ../sefer
+          - name: meida
+            path: ../meida
+          - name: yada
+            path: ../yada
+          - name: navi
+            path: ../navi
